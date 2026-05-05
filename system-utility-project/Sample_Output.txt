@@ -1,0 +1,12 @@
+Sample Output
+
+MyShell> dir
+ Directory of C:\Users
+
+MyShell> echo Hello
+Hello
+
+MyShell> wrongcmd
+Error: Unable to execute command
+
+MyShell> exit
